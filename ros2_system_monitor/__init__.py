@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 #################################################################################
 # Copyright 2009, Willow Garage, Inc.
 # Copyright 2013 by Ralf Kaestner
@@ -39,5 +37,4 @@ from .mem_monitor import MemMonitor
 from .net_monitor import NetMonitor
 from .ntp_monitor import NtpMonitor
 
-__all__ = ['CPUMonitor', 'HDDMonitor',
-           'MemMonitor', 'NetMonitor', 'NtpMonitor']
+__all__ = ["CPUMonitor", "HDDMonitor", "MemMonitor", "NetMonitor", "NtpMonitor"]
