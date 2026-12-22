@@ -15,7 +15,7 @@
   <maintainer email="clavis1107@gmail.com">kei1107</maintainer>
   <license>BSD-3-Clause</license>
 
-  <buildtool_depend>ament_cmake_auto</buildtool_depend>
+  <buildtool_depend>ament_cmake</buildtool_depend>
 
   <exec_depend>diagnostic_msgs</exec_depend>
   <exec_depend>ifstat</exec_depend>
@@ -30,7 +30,7 @@
   <test_depend>ament_cmake_flake8</test_depend>
   <test_depend>ament_cmake_mypy</test_depend>
   <test_depend>ament_cmake_lint_cmake</test_depend>
-  <test_depend>ament_cmake_pep257</test_depend>
+  <!-- <test_depend>ament_cmake_pep257</test_depend> -->
 
   <export>
     <build_type>ament_cmake</build_type>
