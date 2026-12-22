@@ -15,13 +15,15 @@
   <maintainer email="clavis1107@gmail.com">kei1107</maintainer>
   <license>BSD-3-Clause</license>
 
-  <buildtool_depend>ament_cmake</buildtool_depend>
-  <buildtool_depend>ament_cmake_auto</buildtool_depend>
   <buildtool_depend>ament_cmake_python</buildtool_depend>
 
+  <exec_depend>diagnostic_updater</exec_depend>
   <exec_depend>diagnostic_msgs</exec_depend>
   <exec_depend>ifstat</exec_depend>
-  <exec_depend>ntpdate</exec_depend>
+
+  <!-- Rosdep installation of "ntpdate" is broken with recent versions of
+       Ubuntu.    The new ntp package is "ntpsec-ntpdate"   -->
+  <!-- <exec_depend>ntpdate</exec_depend> -->
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>
   <exec_depend>sysstat</exec_depend>
@@ -32,7 +34,7 @@
   <test_depend>ament_cmake_flake8</test_depend>
   <test_depend>ament_cmake_mypy</test_depend>
   <test_depend>ament_cmake_lint_cmake</test_depend>
-  <test_depend>ament_cmake_pep257</test_depend>
+  <!-- <test_depend>ament_cmake_pep257</test_depend> -->
 
   <export>
     <build_type>ament_cmake</build_type>
